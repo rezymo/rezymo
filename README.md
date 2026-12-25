@@ -11,4 +11,15 @@ I work on applied AI and credit risk in financial services. My research interest
 | Which customers does a ranking miss when only 500 records can be reviewed? | [Insurance ranking on COIL 2000](https://github.com/rezymo/coil-insurance-ranking) |
 | How much does viewing a list of quotes tell us about a later purchase? | [Insurance quote conversion](https://github.com/rezymo/insurance-quote-conversion) |
 
-Earlier work on Persian text includes [news classification](https://github.com/rezymo/Persian-News-Classification) and [topic detection](https://github.com/rezymo/Persian-Hot-Topic-Detection).
+## Language and decision-making
+
+My earlier work in NLP focused on search, text classification
+and topic detection. Two small studies revisit these problems
+from an operational perspective.
+
+- [Banking intent routing](https://github.com/rezymo/banking-intent-routing)
+  — When should a classifier leave a request for human review?
+
+- [Topic stability](https://github.com/rezymo/topic-stability)
+  — How much do the groups of documents change when the same
+  topic model is fitted again?
